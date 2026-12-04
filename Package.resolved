@@ -1,5 +1,5 @@
 {
-  "originHash" : "e243d1aa491ee851902701b3181d17d821c4f063706c93c2abfae7c874e76b99",
+  "originHash" : "8bde8d926606c2ee7bbffbf6bb323119cf802b04764704f3be5d979e8b1be95b",
   "pins" : [
     {
       "identity" : "async-http-client",
@@ -51,8 +51,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/vapor/jwt-kit.git",
       "state" : {
-        "revision" : "1b55c7529eff82cd9fa907e67a539404459a02e6",
-        "version" : "5.7.1"
+        "revision" : "9b909ef1c3fc80259f5e41a8eea8e740ada64218",
+        "version" : "5.9.1"
       }
     },
     {
@@ -177,8 +177,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-api",
       "state" : {
-        "revision" : "c123425e1ef3ec24ea9ad48021692390c72d4971",
-        "version" : "0.4.0"
+        "revision" : "3167bcfb9c07fa88cf2b690820dba5fe14ab0342",
+        "version" : "0.7.0"
       }
     },
     {
@@ -186,8 +186,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-auth",
       "state" : {
-        "revision" : "b268b555ad3eb781fcaec3d63633c50318846b4e",
-        "version" : "0.4.0"
+        "revision" : "5389ca2c2d16d0487d9f4ad8050fc21e58f5e352",
+        "version" : "0.7.0"
       }
     },
     {
@@ -195,8 +195,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-cloud-aiplatform-v1",
       "state" : {
-        "revision" : "ddea5e63fbf5b3b7d7c8cc3d1f21b6be243e0c85",
-        "version" : "0.4.0"
+        "revision" : "b42ea70ed2ffde1fb6b5b88b0b75c155c130f5df",
+        "version" : "0.7.0"
       }
     },
     {
@@ -204,8 +204,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-cloud-language-v2",
       "state" : {
-        "revision" : "e2a2bb5d724000b52f8eaa59b45d237a8074a105",
-        "version" : "0.4.0"
+        "revision" : "3f3f1b61f35f2f986c9bb5d49f96fe743cc88aae",
+        "version" : "0.7.0"
       }
     },
     {
@@ -213,8 +213,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-gax",
       "state" : {
-        "revision" : "afb5f25d608802be848d0058fcd7cbc3fc1b32cc",
-        "version" : "0.4.0"
+        "revision" : "ad3ecb7ba1d396d0af223ae3050d48d6f87e99b0",
+        "version" : "0.7.0"
       }
     },
     {
@@ -222,17 +222,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-gax-grpc",
       "state" : {
-        "revision" : "715cc5c27b019cd72105b45d233ab7deb0ef41b0",
-        "version" : "0.4.0"
-      }
-    },
-    {
-      "identity" : "swift-google-rpc",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/googleapis/swift-google-rpc",
-      "state" : {
-        "revision" : "c8e8e7f245089ec640ceaa01b9c33798871a8110",
-        "version" : "0.4.0"
+        "revision" : "edde473ea223a5fd63ae8c2eee45645be33d8629",
+        "version" : "0.7.0"
       }
     },
     {
@@ -240,8 +231,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-wkt",
       "state" : {
-        "revision" : "ba7519a84676e1a9dd9fdd113a2dd31ea8a5d4bd",
-        "version" : "0.4.0"
+        "revision" : "4b0b227d15efe813a4e52fe18be467fd69903c18",
+        "version" : "0.7.0"
       }
     },
     {
@@ -249,8 +240,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/googleapis/swift-google-wkt-convert",
       "state" : {
-        "revision" : "5a1fbb5935bdf37643de896597ca5dc44b25f130",
-        "version" : "0.4.0"
+        "revision" : "e63d1e4ba0178a9a56e17aa87c30d3e885872356",
+        "version" : "0.7.0"
       }
     },
     {
